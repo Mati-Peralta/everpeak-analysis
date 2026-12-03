@@ -15,8 +15,6 @@ Haz clic en el siguiente botón:
 
 [![Open In Colab]([https://colab.research.google.com/assets/colab-badge.svg](https://colab.research.google.com/drive/1LBwGh1B_l41AK0GN1dZgzu_ghoKUDpi7?usp=sharing))]
 
-([URL_DEL_NOTEBOOK_EN_GITHUB](https://github.com/Mati-Peralta/everpeak-analysis/blob/main/everpeak_analysis.ipynb))
-
 O:
 
 1. Abre el archivo `.ipynb` en GitHub
